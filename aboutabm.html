@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Web Design Layout</title>
+  <!-- External CSS-->
+   <link rel="stylesheet" href="Task2_Week 13_Llagas.css">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  padding: 10px;
+}
+
+
+/* Header/Blog Title */
+.header {
+  padding: 30px;
+  text-align: center;
+  background: white;
+}
+
+
+.header h1 {
+  font-size: 50px;
+}
+
+/* Style the top navigation bar */
+.topnav {
+  overflow: hidden;
+  background-color: lightskyblue;
+}
+
+/* Style the topnav links */
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+.topnav a:hover {
+  background-color: #ddd;
+  color: white;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 100%;
+  text-align: center;
+}
+
+/* Right column */
+.rightcolumn {
+  float: left;
+  width: 100%;
+  background-image: url(straightforward-navy-blue-background-ke2k1ple7pk2kekx.jpg);
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Add a card effect for articles */
+.card {
+  background-image: url(straightforward-navy-blue-background-ke2k1ple7pk2kekx.jpg);
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background-image: url("navylxghtblxe.jpg");
+  background-repeat: no-repeat;
+  margin-top: 20px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+
+
+
+/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+
+
+/* Normal link */
+a {
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  font-size: 24px;
+  background-color: lightskyblue;
+  padding: 20px 40px;
+  border-radius: 8px;
+  font-family: Arial;
+}
+
+/* When mouse is over the link */
+a:hover {
+  background-color: darkblue;
+  color: yellow;
+}
+
+/* When link is clicked */
+a:active {
+  background-color: red;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo"></div>
+
+</div>
+
+
+<div class="topnav">
+  <a href="aboutlcba.html">LCBA</a>
+  <a href="aboutabm.html">ABM</a>
+  <a href="imagegallery.html">Image Gallery</a>
+  <a href="videogallery.html">Video Gallery</a>
+  <a href="testgame.html" style="float:right">Games</a>
+</div>
+
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card" style="color: white;">
+      <h1>ABM</h1>
+      <h2>Accountancy, Business, and Management</h2>
+<img id="myImg" src="484351315_976248257551852_7856005429883961727_n.jpg" alt="Snow" style="width:100%;max-width:900px">
+ <div style="text-align: left; color: white; margin-top: 20px; font-size: 20px;">
+    <h1>What is ABM?</h1>
+    <p>ABM, which stands for Accountancy, Business, and Management, is one of LCBA’s Senior High School (SHS) programs offered under the Academic Track.</p>
+    <p>The Accountancy, Business, and Management (ABM) Strand equips students with essential knowledge and skills in business, finance, and entrepreneurship. It helps learners develop strong leadership, decision-making, and management abilities, preparing them for future careers in accounting, business administration, marketing, banking, and other business-related fields.	</p>
+    <ul>This strand is best for students who are intrested in:</ul>
+    <li>Business and entrepreneurship</li>
+    <li>Accounting and finance</li>
+    <li>Marketing and management</li>
+    <li>Economics and corporate operations</li>
+  </div>
+
+  <h1>What You Learn in ABM</h1>
+  <h3>In ABM, you will study subjects like:</h2>
+
+    <div class="newcard">
+  <h1></h1>
+
+
+  <!-- Unordered List -->
+  <ul class="centered-list">
+    <li>Fundamentals of Accounting, Business, and Management</li>
+    <li>Business Mathematics</li>
+    <li>Applied Economics</li>
+    <li>Principles of Marketing</li>
+    <li>Business Ethics and Social Responsibility</li>
+    <li>Entrepreneurship</li>
+  </ul>
+</div>
+
+<center>
+  <h1 style="display:inline-block; margin-right:400px;">Possible College Courses After ABM</h1>
+  <h1 style="display:inline-block; margin-left: 700;">Future Careers</h1>
+</center>
+
+<div class="top-boxes-container">
+
+  <!-- First Box -->
+  <div class="textbox-card">
+    <h2 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">ABM is a great foundation if you plan to take:</h2>
+    <ul>
+      <li>Accountancy</li>
+      <li>Business Administration</li>
+      <li>Financial Management</li>
+      <li>Marketing Management</li>
+      <li>Entrepreneurship</li>
+      <li>Economics</li>
+    </ul>
+  </div>
+
+  <!-- Second Box -->
+  <div class="textbox-card" >
+    <h2 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;" >ABM students often pursue careers such as:</h2>
+    <ul>
+      <li>Accountant</li>
+      <li>Business owner / Entrepreneur</li>
+      <li>Marketing officer</li>
+      <li>Bank or finance employee</li>
+      <li>Manager or corporate professional</li>
+    </ul>
+  </div>
+
+</div>
+
+
+
+<!-- The Modal -->
+<div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+  <div id="caption"></div>
+</div>
+
+    </div>
+    
+  </div>
+
+
+  <div class="rightcolumn">
+    <div class="slideshow-container" style="max-width: 900px; position: relative; margin: auto;">
+
+  <!-- Slides -->
+  <div class="mySlides fade">
+    <img src="business owner.jpg" style="width:100%">
+    <div class="caption">Business Owner</div>
+  </div>
+
+  <div class="mySlides fade">
+    <img src="accounting-1-e1697121192371.jpg" style="width:100%">
+    <div class="caption">Accountant</div>
+  </div>
+
+  <div class="mySlides fade">
+    <img src="Marketing.jpg" style="width:100%">
+    <div class="caption">Marketing Manager</div>
+  </div>
+
+  <div class="mySlides fade">
+    <img src="finance.webp" style="width:100%">
+    <div class="caption">Bank or finance employee</div>
+  </div>
+
+  <div class="mySlides fade">
+    <img src="Businessssssssssss.jpg" style="width:100%">
+    <div class="caption">Manager or corporate professional</div>
+  </div>
+
+</div>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+
+  // Hide all slides
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+
+  // Increment index
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}
+
+  // Show the current slide
+  slides[slideIndex - 1].style.display = "block";
+
+  // Change slide every 3 seconds
+  setTimeout(showSlides, 3000);
+}
+</script>
+
+<style>
+/* Caption styling */
+.caption {
+  color: white;
+  font-size: 20px;
+  padding: 10px;
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  background-color: rgba(0,0,0,0.4); /* semi-transparent black */
+  border-radius: 10px;
+}
+
+/* Fade animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+</style>
+    <div class="card">
+    </div>
+
+
+    <div class="card">
+    </div>
+    
+  </div>
+</div>
+
+
+<div class="footer" style="color: white;">
+  <h2 style="font-size: small;">© 2026 LAGUNA COLLEGE OF BUSINESS AND ARTS  </h2>
+</div>
+
+
+</body>
+</html>
+

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Web Design Layout</title>
+  <!-- External CSS-->
+   <link rel="stylesheet" href="Task2_Week 13_Llagas.css">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  padding: 10px;
+}
+
+
+/* Header/Blog Title */
+.header {
+  padding: 30px;
+  text-align: center;
+  background-image: url(straightforward-navy-blue-background-ke2k1ple7pk2kekx.jpg);
+}
+
+
+.header h1 {
+  font-size: 50px;
+}
+
+/* Style the top navigation bar */
+.topnav {
+  overflow: hidden;
+  background-color: lightskyblue;
+}
+
+/* Style the topnav links */
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+.topnav a:hover {
+  background-color: #ddd;
+  color: white;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px;
+  border-radius: 15px;
+  background-image: url(straightforward-navy-blue-background-ke2k1ple7pk2kekx.jpg);
+}
+
+/* Right column */
+.rightcolumn {
+  float: left;
+  width: 0%;
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Add a card effect for articles */
+.card {
+  background-image: url(straightforward-navy-blue-background-ke2k1ple7pk2kekx.jpg);
+  padding: 20px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background-image: url("navylxghtblxe.jpg");
+  background-repeat: no-repeat;
+  margin-top: 20px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+
+
+
+/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+
+
+/* Normal link */
+a {
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  font-size: 24px;
+  background-color: lightskyblue;
+  padding: 20px 40px;
+  border-radius: 8px;
+  font-family: Arial;
+}
+
+/* When mouse is over the link */
+a:hover {
+  background-color: darkblue;
+  color: yellow;
+}
+
+/* When link is clicked */
+a:active {
+  background-color: red;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo"></div>
+
+</div>
+
+
+<div class="topnav">
+  <a href="aboutlcba.html">LCBA</a>
+  <a href="aboutabm.html">ABM</a>
+  <a href="imagegallery.html">Image Gallery</a>
+  <a href="videogallery.html">Video Gallery</a>
+  <a href="testgame.html" style="float:right">Games</a>
+</div>
+
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card" style="color: white;">
+        <h1>ABM</h1>
+        <h2>Image Gallery</h2>
+      <style>
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 80%;
+}
+
+.slideshow-container {
+  position: relative;
+  width: 100%;
+  height: 80vh; /* Full screen height */
+  overflow: hidden;
+}
+
+.mySlides {
+  display: none;
+  width: 100%;
+  height: 80vh;
+}
+
+.mySlides img {
+  width: 100%;
+  height: 80vh;
+  object-fit: cover;
+}
+
+/* Buttons */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  font-size: 40px;
+  color: white;
+  padding: 16px;
+  cursor: pointer;
+  user-select: none;
+  transform: translateY(-50%);
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<div class="slideshow-container">
+
+  <!-- 10 Slides -->
+
+  <div class="mySlides">
+    <img src="482824667_520178934090035_8985382068667051845_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="483297319_1696036941328000_5882815420827532388_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="483470891_1339691333823466_3918156309103906532_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="483494761_1257640923029542_8218622861513374783_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="483498754_991786779682059_3094220044226488902_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="483470891_1339691333823466_3918156309103906532_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="483846759_998879335024583_4200213736788618572_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="484351315_976248257551852_7856005429883961727_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="485142242_958844983120710_3770005746920148215_n.jpg">
+  </div>
+
+  <div class="mySlides">
+    <img src="ABMM.jpg">
+  </div>
+
+  <!-- Buttons -->
+  <span class="prev" onclick="plusSlides(-1)">❮</span>
+  <span class="next" onclick="plusSlides(1)">❯</span>
+
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+
+  slides[slideIndex-1].style.display = "block";
+}
+</script>
+    </div>
+    
+  </div>
+
+
+
+    
+  </div>
+</div>
+<div class="footer" style="color: white;">
+  <h2 style="font-size: small;">© 2026 LAGUNA COLLEGE OF BUSINESS AND ARTS  </h2>
+</div>
+
+
+</body>
+</html>
+

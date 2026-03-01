@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Responsive Web Design Layout</title>
+
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  padding: 10px;
+  margin: 0;
+}
+
+/* Header */
+.header {
+  padding: 30px;
+  text-align: center;
+  background: white;
+}
+
+.header h1 {
+  font-size: 50px;
+}
+
+/* Navigation */
+.topnav {
+  overflow: hidden;
+  background-color: lightskyblue;
+}
+
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: white;
+}
+
+/* Layout */
+.leftcolumn {   
+  width: 100%;
+  text-align: center;
+}
+
+/* Card */
+.card {
+  background-image: url("straightforward-navy-blue-background-ke2k1ple7pk2kekx.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 60px;
+  margin-top: 20px;
+  color: white;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background-image: url("navylxghtblxe.jpg");
+  background-repeat: no-repeat;
+  margin-top: 20px;
+  color: white;
+}
+
+/* ================= GAME STYLE ================= */
+
+.game-wrapper{
+  display:flex;
+  justify-content:center;
+  margin-top:40px;
+}
+
+/* GAME AREA */
+#game{
+    position:relative;
+    width:100%;
+    max-width:700px;
+    height:260px;
+    overflow:hidden;
+    border-bottom:10px solid #4caf50;
+    background:#4fc3f7;
+    margin:auto;
+}
+
+/* CASTLE */
+#castle{
+    position:absolute;
+    top:20px;
+    left:10px;
+    width:70px;
+    height:70px;
+    background:#9e9e9e;
+    border:4px solid #616161;
+}
+#castle::after{
+    content:"";
+    position:absolute;
+    bottom:-20px;
+    left:20px;
+    width:30px;
+    height:20px;
+    background:#424242;
+}
+
+/* GROUND */
+#ground{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:60px;
+    background:#8d6e3f;
+}
+
+/* ENEMIES */
+.enemy{
+    position:absolute;
+    bottom:60px;
+    width:60px;
+    height:30px;
+    background:#6a1b9a;
+    border-radius:4px;
+}
+.enemy::before,
+.enemy::after{
+    content:"";
+    position:absolute;
+    bottom:-8px;
+    width:10px;
+    height:10px;
+    background:black;
+    border-radius:50%;
+}
+.enemy::before{ left:8px; }
+.enemy::after{ right:8px; }
+
+/* UI */
+#ui{
+    background:#a06c3b;
+    padding:15px;
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+#keypad{
+    display:grid;
+    grid-template-columns:repeat(3,60px);
+    gap:10px;
+}
+
+button{
+    font-size:22px;
+    padding:15px;
+    border-radius:10px;
+    border:none;
+    cursor:pointer;
+}
+
+#panel{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+#question{
+    background:#ccc;
+    padding:10px;
+    font-size:26px;
+    text-align:center;
+    border-radius:8px;
+}
+
+#answer{
+    background:#4caf50;
+    padding:10px;
+    font-size:26px;
+    text-align:center;
+    color:white;
+    border-radius:8px;
+}
+
+#enter{
+    font-size:26px;
+    padding:12px;
+    border-radius:10px;
+    border:none;
+}
+
+/* Responsive */
+@media screen and (max-width: 800px) {
+  #game{
+    width:100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+ <div class="logo"></div>
+</div>
+
+<div class="topnav">
+  <a href="aboutlcba.html">LCBA</a>
+  <a href="aboutabm.html">ABM</a>
+  <a href="imagegallery.html">Image Gallery</a>
+  <a href="videogallery.html">Video Gallery</a>
+  <a href="testgame.html" style="float:right">Games</a>
+</div>
+
+<div class="leftcolumn">
+  <div class="card">
+    <h1>ABM Calculator Game!</h1>
+
+
+    <div class="game-wrapper">
+      <div id="game">
+        <div id="castle"></div>
+        <div id="ground"></div>
+      </div>
+    </div>
+
+    <div id="ui">
+      <div id="keypad">
+        <button onclick="addNum(1)">1</button>
+        <button onclick="addNum(2)">2</button>
+        <button onclick="addNum(3)">3</button>
+        <button onclick="addNum(4)">4</button>
+        <button onclick="addNum(5)">5</button>
+        <button onclick="addNum(6)">6</button>
+        <button onclick="addNum(7)">7</button>
+        <button onclick="addNum(8)">8</button>
+        <button onclick="addNum(9)">9</button>
+        <button onclick="addNum(0)" style="grid-column:span 3;">0</button>
+      </div>
+
+      <div id="panel">
+        <div id="question">0 x 0</div>
+        <div id="answer">0</div>
+        <button id="enter" onclick="check()">Enter</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="footer">
+  <h2 style="font-size: small;">© 2026 LAGUNA COLLEGE OF BUSINESS AND ARTS</h2>
+</div>
+
+<script>
+const game = document.getElementById("game");
+const castle = document.getElementById("castle");
+
+let enemies = [];
+let input = "";
+let a, b, correct;
+let gameRunning = true;
+
+// SPAWN ENEMIES
+function spawnEnemies(){
+    game.querySelectorAll(".enemy").forEach(e=>e.remove());
+    enemies = [];
+    for(let i=0;i<3;i++){
+        let e = document.createElement("div");
+        e.className = "enemy";
+        e.style.left = (600 + i*120) + "px";
+        game.appendChild(e);
+        enemies.push({el:e, speed:1 + i*0.4});
+    }
+}
+
+// NEW QUESTION
+function newQuestion(){
+    a = Math.floor(Math.random()*9)+1;
+    b = Math.floor(Math.random()*9)+1;
+    correct = a * b;
+    document.getElementById("question").innerText = a + " x " + b;
+}
+
+// GAME OVER
+function gameOver(){
+    gameRunning = false;
+
+    // Remove old enemies
+    enemies.forEach(e => e.el.remove());
+
+    // Create Game Over Box
+    let box = document.createElement("div");
+    box.id = "gameOverBox";
+    box.style.position = "absolute";
+    box.style.top = "80px";
+    box.style.left = "50%";
+    box.style.transform = "translateX(-50%)";
+    box.style.background = "black";
+    box.style.color = "white";
+    box.style.padding = "20px";
+    box.style.textAlign = "center";
+    box.style.borderRadius = "10px";
+
+    box.innerHTML = `
+        <h2>GAME OVER</h2>
+        <button onclick="restartGame()" style="padding:10px 20px; font-size:18px; border-radius:8px;">Play Again</button>
+    `;
+
+    game.appendChild(box);
+}
+
+// RESTART GAME (no page reload)
+function restartGame(){
+    let box = document.getElementById("gameOverBox");
+    if(box) box.remove();
+
+    gameRunning = true;
+    spawnEnemies();
+    newQuestion();
+}
+
+// GAME LOOP
+function loop(){
+    if(gameRunning){
+        enemies.forEach(e=>{
+            let x = e.el.offsetLeft;
+            x -= e.speed;
+
+            if(x <= castle.offsetWidth + 10){
+                gameOver();
+            }
+
+            e.el.style.left = x + "px";
+        });
+    }
+    requestAnimationFrame(loop);
+}
+
+// INPUT
+function addNum(n){
+    if(!gameRunning) return;
+    input += n;
+    document.getElementById("answer").innerText = input;
+}
+
+function check(){
+    if(!gameRunning) return;
+
+    if(parseInt(input) === correct){
+        spawnEnemies();
+        newQuestion();
+    }
+    input="";
+    document.getElementById("answer").innerText="0";
+}
+
+// START
+spawnEnemies();
+newQuestion();
+loop();
+</script>
+
+</body>
+</html>

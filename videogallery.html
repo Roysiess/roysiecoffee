@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Web Design Layout</title>
+  <!-- External CSS-->
+   <link rel="stylesheet" href="Task2_Week 13_Llagas.css">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  padding: 10px;
+}
+
+
+/* Header/Blog Title */
+.header {
+  padding: 30px;
+  text-align: center;
+  background: white;
+}
+
+
+.header h1 {
+  font-size: 50px;
+}
+
+/* Style the top navigation bar */
+.topnav {
+  overflow: hidden;
+  background-color: lightskyblue;
+}
+
+/* Style the topnav links */
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+.topnav a:hover {
+  background-color: #ddd;
+  color: white;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 100%;
+  text-align: center;
+}
+
+/* Right column */
+.rightcolumn {
+  float: left;
+  width: 0%;
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Add a card effect for articles */
+.card {
+  background-image: url(straightforward-navy-blue-background-ke2k1ple7pk2kekx.jpg);
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background-image: url("navylxghtblxe.jpg");
+  background-repeat: no-repeat;
+  margin-top: 20px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+
+
+
+/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+
+
+/* Normal link */
+a {
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  font-size: 24px;
+  background-color: lightskyblue;
+  padding: 20px 40px;
+  border-radius: 8px;
+  font-family: Arial;
+}
+
+/* When mouse is over the link */
+a:hover {
+  background-color: darkblue;
+  color: yellow;
+}
+
+/* When link is clicked */
+a:active {
+  background-color: red;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo"></div>
+
+</div>
+
+
+<div class="topnav">
+  <a href="aboutlcba.html">LCBA</a>
+  <a href="aboutabm.html">ABM</a>
+  <a href="imagegallery.html">Image Gallery</a>
+  <a href="videogallery.html">Video Gallery</a>
+  <a href="testgame.html" style="float:right">Games</a>
+</div>
+
+
+<div class="row">
+  <div class="leftcolumn" style="color: white;">
+    <div class="card">
+      <h1 style="text-align:center; margin-top:50px;">ABM Product's Promotion</h1>
+
+<div style="display:flex; justify-content:center; gap:40px; flex-wrap:wrap; margin-top:30px;">
+
+  <!-- Video 1 -->
+  <div style="text-align:center;">
+    <h2>ABM's Fruity Jelly</h2>
+    <video width="600" height="500" controls>
+      <source src="PRODUCTIVITY 1 (1).mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <!-- Video 2 -->
+  <div style="text-align:center;">
+    <h2>ABM's Cheez-O</h2>
+    <video width="600" height="500" controls>
+      <source src="PRODUCTIVITY 2.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+</div>
+    </div>
+
+  </div>
+</div>
+<div class="footer" style="color: white;">
+  <h2 style="font-size: small;">© 2026 LAGUNA COLLEGE OF BUSINESS AND ARTS  </h2>
+</div>
+
+
+</body>
+</html>
+
